@@ -6,9 +6,9 @@
  */
 export const dict = {
   ru: {
-    'meta.title': 'Keyframe: сайты и боты на чистом коде',
+    'meta.title': 'Keyframe: сайты и боты без конструкторов',
     'meta.description':
-      'Keyframe: сайты и боты на чистом коде. Лендинги, многостраничники и чат-боты с 3D, анимацией и интеграциями с Telegram и CRM. Сайты публикуем от 3 рабочих дней.',
+      'Keyframe: сайты и боты без конструкторов. Лендинги, многостраничники и чат-боты с 3D, анимацией и интеграциями с Telegram и CRM. Чистый код или WordPress со своей темой. Сайты публикуем от 3 рабочих дней.',
 
     'nav.skip': 'К содержимому',
     'nav.work': 'Работы',
@@ -19,12 +19,12 @@ export const dict = {
     'cta.secondary': 'Смотреть работы',
     'nav.menu': 'Меню',
 
-    'hero.eyebrow': 'Сайты и боты на чистом коде',
+    'hero.eyebrow': 'Сайты и боты без конструкторов',
     'hero.lede':
       '<strong>Лендинги, многостраничники, боты, 3D и анимация.</strong> Полный цикл: от текста и дизайна до публикации.',
     'hero.meta1': 'Анимации своей разработки',
     'hero.meta2': 'От 3 рабочих дней',
-    'hero.meta3': 'Код без конструкторов',
+    'hero.meta3': 'Чистый код или WordPress',
     'hero.scroll': 'Листайте',
 
     'work.label': 'Работы',
@@ -244,7 +244,7 @@ export const dict = {
       'Отрисовываем один-два главных экрана и утверждаем стиль. Остальные блоки оформляются в той же системе: шрифты и компоненты переиспользуются.',
     'process.s3.title': 'Вёрстка и интеграции',
     'process.s3.text':
-      'Верстаем на коде, адаптируем под телефон и планшет, подключаем анимации, форму заявки, уведомления в Telegram и аналитику.',
+      'Пишем сами, без конструкторов: на чистом коде или своей темой WordPress, если сайт нужно пополнять самим. Адаптируем под телефон и планшет, подключаем анимации, форму заявки, уведомления в Telegram и аналитику.',
     'process.s4.title': 'Публикация и правки',
     'process.s4.text':
       'Проверяем на реальных устройствах, публикуем, привязываем домен. Затем согласованные круги правок и помощь с мелочами первые две недели.',
@@ -254,15 +254,15 @@ export const dict = {
     'contact.text':
       'Напишите в Telegram пару строк о задаче. Отвечаем сами, без ботов и анкет на двадцать полей. Если по срокам или бюджету не сойдёмся, скажем сразу.',
 
-    'footer.note': 'Сайты и боты на чистом коде. Ключевой кадр: тот, с которого начинается движение.',
+    'footer.note': 'Сайты и боты без конструкторов. Ключевой кадр: тот, с которого начинается движение.',
     'footer.privacy': 'Политика конфиденциальности',
     'footer.oferta': 'Публичная оферта',
   },
 
   en: {
-    'meta.title': 'Keyframe: sites and bots, hand-coded',
+    'meta.title': 'Keyframe: sites and bots, no page builders',
     'meta.description':
-      'Keyframe: sites and bots, hand-coded. Landing pages, multi-page sites and chat bots with 3D, animation, and Telegram and CRM integrations. Sites go live from 3 working days.',
+      'Keyframe: sites and bots, no page builders. Landing pages, multi-page sites and chat bots with 3D, animation, and Telegram and CRM integrations. Hand-coded or WordPress with a custom theme. Sites go live from 3 working days.',
 
     'nav.skip': 'Skip to content',
     'nav.work': 'Work',
@@ -273,12 +273,12 @@ export const dict = {
     'cta.secondary': 'See the work',
     'nav.menu': 'Menu',
 
-    'hero.eyebrow': 'Sites and bots, hand-coded',
+    'hero.eyebrow': 'Sites and bots, no page builders',
     'hero.lede':
       '<strong>Landing pages, multi-page sites, bots, 3D and motion.</strong> The full cycle, from copy and design to launch.',
     'hero.meta1': 'Custom-built animation',
     'hero.meta2': 'From 3 working days',
-    'hero.meta3': 'Code without page builders',
+    'hero.meta3': 'Hand-coded or WordPress',
     'hero.scroll': 'Scroll',
 
     'work.label': 'Work',
@@ -494,7 +494,7 @@ export const dict = {
       'We design one or two main screens and lock the style. The rest is built in the same system, so type and components get reused.',
     'process.s3.title': 'Build and integrations',
     'process.s3.text':
-      'We hand-code it, adapt it for phone and tablet, then wire up the animation, the enquiry form, Telegram notifications and analytics.',
+      'We write the code ourselves, no page builders: hand-coded from scratch, or a custom WordPress theme when you want to update the site yourself. Then we adapt it for phone and tablet and wire up the animation, the enquiry form, Telegram notifications and analytics.',
     'process.s4.title': 'Launch and revisions',
     'process.s4.text':
       'We test on real devices, publish, and connect the domain. After that: the agreed rounds of revisions, plus help with small things for the first two weeks.',
@@ -504,7 +504,7 @@ export const dict = {
     'contact.text':
       'Send a couple of lines about the project on Telegram. You talk to a person, with no bots or twenty-field forms. If the timeline or budget does not work, we say so straight away.',
 
-    'footer.note': 'Sites and bots, hand-coded. A keyframe is where the movement starts.',
+    'footer.note': 'Sites and bots, no page builders. A keyframe is where the movement starts.',
     // Сами документы остаются только на русском — это юридический текст под
     // конкретную юрисдикцию (152-ФЗ, самозанятость), переводить нечего;
     // переведена только подпись ссылки, чтобы EN-посетитель понимал, куда идёт
