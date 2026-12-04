@@ -26,6 +26,15 @@
   border-right: 1px solid var(--line);
 }
 
+.work-card.work-card--flip {
+  flex-direction: row-reverse;
+}
+
+.work-card--flip .work-card__media {
+  border-right: 0;
+  border-left: 1px solid var(--line);
+}
+
 .work-card--lead .work-card__media :is(img, video) {
   height: 100%;
   min-height: 340px;
@@ -164,6 +173,21 @@
   transform: translate(3px, -3px);
 }
 
+/* Несколько сайтов в одной карточке: стрелка уезжает только у ссылки под курсором */
+.work-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-6);
+}
+
+.work-card:hover .work-card__links .work-card__link span:last-child {
+  transform: none;
+}
+
+.work-card__links .work-card__link:hover span:last-child {
+  transform: translate(3px, -3px);
+}
+
 @media (max-width: 980px) {
   .work-grid {
     grid-template-columns: 1fr;
@@ -176,6 +200,7 @@
   .work-card--lead .work-card__media {
     flex: none;
     border-right: 0;
+    border-left: 0;
     border-bottom: 1px solid var(--line);
   }
   .work-card--lead .work-card__media :is(img, video) {

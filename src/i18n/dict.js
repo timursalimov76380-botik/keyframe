@@ -37,6 +37,17 @@ export const dict = {
     'work.card5.kind': 'Вёрстка по Figma и анимации',
     'work.card5.text':
       'B2B-агрегатор автозапчастей: поиск по артикулу и VIN, кабинеты покупателя и поставщика, заказ с доставкой СДЭК. Сверстали больше 60 экранов пиксель в пиксель по макету из Figma. Анимации придумали сами: хиро двигается за курсором, а по карте расходится волна доставки из Москвы. Мобильную версию тоже собрали сами, из макета был только UI-Kit.',
+    'work.card6.kind': "Переезд с Тильды на WordPress",
+    'work.card6.text':
+      "Детейлинг-студия в Москве ушла с Тильды на свой сайт, который пополняет сама. Каталог из 45 услуг с ценами для шести классов авто и подбором по марке и модели, работы с фильтрами. Заявки сразу попадают сделками в amoCRM, первая пришла в день запуска. PageSpeed: 99 на компьютере и 86 на телефоне.",
+    'work.card6.alt': "Главный экран сайта детейлинг-студии Luxe Auto",
+    'work.card7.kind': "Курсы и книги с оплатой",
+    'work.card7.text':
+      "Три сайта для психолога и автора книг: курс «Код уважения», видеокурс «Пересборка» и две книги. Все работают на одном сервере с общей оплатой через Robokassa и одной админкой. Доступ приходит сразу после оплаты: PDF по временной защищённой ссылке или приглашение в закрытый Telegram-канал. В админке заказы, ручная выдача доступа и статистика по источникам трафика.",
+    'work.card7.alt': "Три лендинга Nagaichenko: курс «Код уважения», видеокурс «Пересборка» и книги",
+    'work.card7.link1': "Код уважения",
+    'work.card7.link2': "Пересборка",
+    'work.card7.link3': "Книги",
     'work.card3.kind': 'Каталог с админкой',
     'work.card3.text':
       'Доставка еды с меню на пятьдесят с лишним позиций. Главной задачей было дать владельцу менять состав и цены самому: каталог, корзина и админка на Next.js, где блюдо правится за полминуты и без разработчика.',
@@ -279,6 +290,17 @@ export const dict = {
     'work.card5.kind': 'Figma build and motion',
     'work.card5.text':
       'A B2B auto parts marketplace: search by part number and VIN, buyer and supplier dashboards, checkout with CDEK delivery. We built 60+ screens pixel-perfect from the Figma file. The animation is our own: the hero follows the cursor, and a delivery wave spreads across the map from Moscow. We also built the mobile version ourselves, working from a mobile UI kit alone.',
+    'work.card6.kind': "Tilda to WordPress move",
+    'work.card6.text':
+      "A Moscow detailing studio moved off Tilda to its own site that the team updates themselves. A catalogue of 45 services with prices for six car classes and a make-and-model lookup, plus a filterable portfolio. Requests land in amoCRM as deals, and the first one came in on launch day. PageSpeed: 99 on desktop, 86 on mobile.",
+    'work.card6.alt': "Home screen of the Luxe Auto detailing studio website",
+    'work.card7.kind': "Course and book shop",
+    'work.card7.text':
+      "Three sites for a psychologist and author: a course on personal boundaries, a video course and two books. They all run on one server with shared Robokassa checkout and a single admin panel. Access arrives right after payment: a PDF via a temporary secure link or an invite to a private Telegram channel. The admin panel shows orders, manual access grants and traffic source stats.",
+    'work.card7.alt': "Three Nagaichenko landing pages: a boundaries course, a video course and books",
+    'work.card7.link1': "Boundaries course",
+    'work.card7.link2': "Video course",
+    'work.card7.link3': "Books",
     'work.card3.kind': 'Catalogue with admin panel',
     'work.card3.text':
       'A food delivery menu of fifty-plus items. The main job was letting the owner change prices and dishes without us: a Next.js catalogue, cart and admin panel where an item is edited in half a minute.',
