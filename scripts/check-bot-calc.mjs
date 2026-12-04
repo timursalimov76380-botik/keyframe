@@ -10,9 +10,9 @@ import puppeteer from 'puppeteer';
 const url = process.argv[2] || 'http://localhost:5195/';
 const TIERS = ['base', 'standard', 'premium'];
 const EXPECTED = {
-  base: { days: '2–3', price: 12000 },
-  standard: { days: '4–6', price: 25000 },
-  premium: { days: '7–10', price: 45000 },
+  base: { days: '2–3', price: 18000 },
+  standard: { days: '4–6', price: 35000 },
+  premium: { days: '7–10', price: 60000 },
 };
 
 const CHROME = [
@@ -108,7 +108,7 @@ const afterSwitch = await page.evaluate(() => {
   const both = afterSwitch.opts.find((o) => o.value === 'both');
   if (!max?.hidden) issues.push('option[max] не скрыт в EN');
   if (!both?.hidden) issues.push('option[both] не скрыт в EN');
-  // На premium тарифе (последний выбранный) без надбавки должно быть 45 000 ₽
+  // На premium тарифе (последний выбранный) без надбавки должно быть 60 000 ₽
   if (issues.length) {
     problems += issues.length;
     console.log(`✗ смена языка ru→en (был выбран «both»)  →  ${issues.join('; ')}`);

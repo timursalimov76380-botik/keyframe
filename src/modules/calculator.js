@@ -2,48 +2,61 @@ import { t, onLangChange } from './i18n.js';
 import { formatPrice, onRateChange } from './currency.js';
 
 /**
- * Цифры взяты из действующих коммерческих предложений студии, а не выдуманы:
- * лендинг / многостраничник / дизайн-макет / интернет-магазин, три тарифа в каждом.
+ * Цифры совпадают с коммерческими предложениями в E:\Claude\Saiti\Birzhi
+ * (подняты в декабре 2026 вместе с КП): лендинг / многостраничник / сайт на WordPress /
+ * дизайн-макет / интернет-магазин, три тарифа в каждом.
  * Сроки — в рабочих днях, [минимум, максимум].
  *
  * plan.cms:
  *   null              — панели не бывает (дизайн-макет сдаётся до разработки)
  *   { price, days }   — платная опция, добавляется чекбоксом
- *   { included: true } — уже входит в тариф, чекбокс заблокирован во включённом виде
+ *   { included: true } — уже входит в тариф, чекбокс заблокирован во включённом виде;
+ *                        note — ключ подписи, если она отличается от магазинной
  */
 const PRICING = {
   landing: {
-    cms: { price: 3000, days: [1, 2] },
+    cms: { price: 5000, days: [1, 2] },
     tiers: {
-      base: { price: 9000, days: [3, 3] },
-      standard: { price: 16000, days: [3, 4] },
-      premium: { price: 27000, days: [5, 6] },
+      base: { price: 15000, days: [3, 3] },
+      standard: { price: 25000, days: [3, 4] },
+      premium: { price: 40000, days: [5, 6] },
     },
   },
   multipage: {
-    cms: { price: 5000, days: [2, 3] },
+    cms: { price: 8000, days: [2, 3] },
     tiers: {
-      base: { price: 18000, days: [4, 5] },
-      standard: { price: 30000, days: [6, 7] },
-      premium: { price: 45000, days: [9, 11] },
+      base: { price: 30000, days: [4, 5] },
+      standard: { price: 45000, days: [6, 7] },
+      premium: { price: 70000, days: [9, 11] },
+    },
+  },
+  wordpress: {
+    // Своя тема без конструкторов. Админка WordPress и есть панель редактирования,
+    // поэтому отдельной опции нет. Цены выше многостраничника с Decap того же объёма:
+    // тема, поля админки, защита входа и инструкция для заказчика — отдельная работа
+    cms: { included: true, note: 'calc.cmsNoteIncludedWp' },
+    tiers: {
+      base: { price: 35000, days: [5, 7] },
+      standard: { price: 65000, days: [10, 14] },
+      premium: { price: 120000, days: [15, 20] },
     },
   },
   design: {
     // Макет сдаётся до разработки, панели редактирования у него быть не может
     cms: null,
     tiers: {
-      base: { price: 5000, days: [1, 1] },
-      standard: { price: 12000, days: [3, 3] },
-      premium: { price: 25000, days: [5, 5] },
+      base: { price: 8000, days: [1, 1] },
+      standard: { price: 18000, days: [3, 3] },
+      premium: { price: 35000, days: [5, 5] },
     },
   },
   shop: {
     // Простая CMS входит в магазин на любом тарифе — в КП это не опция, а часть тарифа
     cms: { included: true },
     tiers: {
-      base: { price: 35000, days: [6, 7] },
-      standard: { price: 55000, days: [8, 10] },
-      premium: { price: 85000, days: [11, 15] },
+      base: { price: 55000, days: [6, 7] },
+      standard: { price: 85000, days: [8, 10] },
+      premium: { price: 130000, days: [11, 15] },
     },
   },
 };
@@ -97,7 +110,7 @@ export function initCalculator() {
         state === 'off'
           ? t('calc.cmsNoteOff')
           : state === 'included'
-            ? t('calc.cmsNoteIncluded')
+            ? t(cms.note || 'calc.cmsNoteIncluded')
             : t('calc.cmsNote');
     }
 

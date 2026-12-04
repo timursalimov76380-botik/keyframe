@@ -8,7 +8,7 @@ import { existsSync } from 'node:fs';
 import puppeteer from 'puppeteer';
 
 const url = process.argv[2] || 'http://localhost:5195/';
-const KINDS = ['landing', 'multipage', 'design', 'shop'];
+const KINDS = ['landing', 'multipage', 'wordpress', 'design', 'shop'];
 const TIERS = ['base', 'standard', 'premium'];
 const LANGS = ['ru', 'en'];
 
